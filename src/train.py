@@ -6,7 +6,7 @@ from sklearn.metrics import accuracy_score #evaluate the classification model
 from sklearn.datasets import load_iris #import datasets
 import joblib #save & load trained ML models
 
-def train_and_save_model(random_state = 42, C_param= 1.0):
+def train_and_save_model(random_state = 1, C_param= 1.0):
     #Load data
     iris = load_iris(as_frame=True) #load built in dataset provided by scikit-learn
     df = iris.frame
