@@ -5,5 +5,5 @@ stages:
     deps:
     - path: src/train.py
       hash: md5
-      md5: 79c4fca385127f84c34b7e0a0ab19d11
-      size: 1378
+      md5: 84d942a5560cd9ad794cb67a54f32a6a
+      size: 1377
